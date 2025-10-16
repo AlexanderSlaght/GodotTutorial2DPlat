@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="2D Platformer Tutorial"
-run/main_scene="uid://dng3tqn12iju4"
+run/main_scene="uid://bh0acdhgxs5gs"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -26,6 +26,11 @@ project/assembly_name="2D Platformer Tutorial"
 [global_group]
 
 AreaExit=""
+player=""
+area_container=""
+player_start_position=""
+HUD=""
+stopwatch=""
 
 [input]
 

@@ -3,7 +3,7 @@ class_name PlayerController
 
 @export var speed = 10.0
 @export var jump_power = 10.0
-
+@export var camera : Camera2D
 var speed_multiplier = 30.0
 var jump_multiplier = -30.0
 var direction = 0
@@ -36,3 +36,7 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, speed * speed_multiplier)
 
 	move_and_slide()
+
+func teleport_to_location(new_location):
+	position = new_location
+	camera.reset_smoothing()

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://ytpkwv78afd4"]
+
+[ext_resource type="Script" uid="uid://djay47qa1xv4b" path="res://Assets/Scripts/stopwatch.gd" id="1_72y6g"]
+
+[node name="Stopwatch" type="Node" groups=["stopwatch"]]
+script = ExtResource("1_72y6g")

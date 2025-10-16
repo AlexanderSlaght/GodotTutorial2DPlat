@@ -1,0 +1,62 @@
+[gd_scene load_steps=4 format=3 uid="uid://dytpnhlyt32ew"]
+
+[ext_resource type="Texture2D" uid="uid://dy6vn2fkdgh48" path="res://Assets/Sprites/energy_cell.png" id="1_7hthr"]
+[ext_resource type="Script" uid="uid://wvads6vi2cr0" path="res://Assets/Scripts/hud.gd" id="1_w5d3o"]
+[ext_resource type="LabelSettings" uid="uid://brxf70mykh50u" path="res://Assets/UI Settings/new_lable_settings.tres" id="2_had68"]
+
+[node name="HUD" type="Control" node_paths=PackedStringArray("energy_cell_label", "portal_label", "stopwatch_label") groups=["HUD"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w5d3o")
+energy_cell_label = NodePath("EnergyCellTexture/EnergyCellLabel")
+portal_label = NodePath("PortalLabel")
+stopwatch_label = NodePath("StopwatchLabel")
+
+[node name="EnergyCellTexture" type="TextureRect" parent="."]
+layout_mode = 1
+offset_left = 32.0
+offset_top = 64.0
+offset_right = 104.0
+offset_bottom = 160.0
+texture = ExtResource("1_7hthr")
+stretch_mode = 4
+
+[node name="EnergyCellLabel" type="Label" parent="EnergyCellTexture"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.423
+anchor_bottom = 0.423
+offset_left = 88.0
+offset_top = -32.607998
+offset_right = 480.0
+offset_bottom = 39.392
+grow_vertical = 2
+text = "X 00"
+label_settings = ExtResource("2_had68")
+vertical_alignment = 1
+
+[node name="PortalLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 16.0
+offset_right = 284.0
+offset_bottom = 56.0
+text = "Portal Closed..."
+label_settings = ExtResource("2_had68")
+
+[node name="StopwatchLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -192.0
+offset_top = 24.0
+offset_bottom = 72.0
+grow_horizontal = 0
+text = "00:00:000"
+label_settings = ExtResource("2_had68")
+vertical_alignment = 1
